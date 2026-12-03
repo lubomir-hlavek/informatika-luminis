@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Týždenné poznámky a odkazy z informatiky, 4. december 2026.">
+  <meta name="theme-color" content="#173f38">
+  <title>4. december 2026 | Informatika pre Luminis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-container d-flex align-items-center justify-content-between">
+      <a class="brand d-flex align-items-center" href="../index.html" aria-label="Informatika pre Luminis, úvodná stránka">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-name">Luminis <span>/</span> Informatika</span>
+      </a>
+      <a class="header-link" href="../index.html">&larr; Všetky týždne</a>
+    </div>
+  </header>
+
+  <main class="week-page">
+    <div class="container site-container">
+      <nav class="breadcrumb-line" aria-label="Navigácia">
+        <a href="../index.html">Prehľad týždňov</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">4. december 2026</span>
+      </nav>
+
+      <header class="week-page-heading">
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> TÝŽDENNÝ ZÁPIS <span class="eyebrow-divider">/</span> 04</p>
+        <h1>4. december <span>2026</span></h1>
+
+      </header>
+
+      <div class="week-content">
+        <section class="content-section" aria-labelledby="velkaci-title">
+          <div class="content-label">
+            <span class="content-number">01</span>
+            <h2 id="velkaci-title">Veľkáči</h2>
+          </div>
+          <div class="content-body">
+            <p><a href="Resources/2026-12-04/Google_Sheets_opakovanie.html" target="_blank" rel="noopener noreferrer">Google Sheets Opakovanie – prezentácia</a><br><a href="Resources/2026-12-04/Google_Sheets_opakovanie.pdf" target="_blank" rel="noopener noreferrer">Otvoriť PDF</a></p>
+            <h3 class="h5 mt-4">Pracovné zošity</h3>
+            <ul>
+              <li><a href="https://docs.google.com/spreadsheets/d/13njwR07lR8RdL5DCT5Z8HIwuloi_Wp3pJHfxJLQeTuA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 01</a></li>
+              <li><a href="https://docs.google.com/spreadsheets/d/1orTkzI-JWMDcg59MFeRVfraXGf2tEajW7-u3SLT4wFA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 02</a></li>
+              <li><a href="https://docs.google.com/spreadsheets/d/1qkHVNzsNQN2pj1aNpSUkuBxWhvulC5ECG1F_m38TlcA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 03</a></li>
+              <li><a href="https://docs.google.com/spreadsheets/d/1FDckw3cHKvDJl6Hk_rqjvFyxDVA32uDetR7RLr5FHSI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 04</a></li>
+              <li><a href="https://docs.google.com/spreadsheets/d/1GPYYtRXtfV628CvN_pdKTN9adaw1mRZUoy0Ika4odnI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 05</a></li>
+              <li><a href="https://docs.google.com/spreadsheets/d/1JV4Sce6C1kSPo7GfvOsfqRVOrhTLAZfFGOqYc-bOepk/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 06</a></li>
+              <li><a href="https://docs.google.com/spreadsheets/d/1QE0ubg__GxX7ENQEclSki3vzQjkFRFw7X3NjIN12oZI/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Sheet 07</a></li>
+            </ul>
+            <h3 class="h5 mt-4" id="pokemon-title">Pokémoni – údaje na precvičovanie</h3>
+            <p>Toto sú skutočné základné herné hodnoty 50 Pokémonov z databázy Pokémon Database: HP (životy), útok, obrana a rýchlosť. Pre prehľadnosť uvádzame hlavný typ každého Pokémona.</p>
+            <p>Zdroj: <a class="text-break" href="https://pokemondb.net/pokedex/all?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">Pokémon Database – kompletný Pokédex</a>.</p>
+            <p>Skopíruj údaje a vlož ich do bunky A1 v Exceli alebo Google Sheets. Údaje sa rozdelia do siedmich stĺpcov.</p>
+            <button class="btn btn-outline-dark mb-2" type="button" id="copy-pokemon">Skopírovať do Excelu</button>
+            <p id="pokemon-status" role="status" aria-live="polite"></p>
+            <div class="table-responsive">
+              <table class="table table-striped" aria-labelledby="pokemon-title">
+                <thead><tr><th scope="col">Č&#237;slo v Pok&#233;dexe</th><th scope="col">Meno</th><th scope="col">Hlavn&#253; typ</th><th scope="col">HP</th><th scope="col">&#218;tok</th><th scope="col">Obrana</th><th scope="col">R&#253;chlosť</th></tr></thead>
+                <tbody>
+<tr><td>1</td><td>Bulbasaur</td><td>Tr&#225;vov&#253;</td><td>45</td><td>49</td><td>49</td><td>45</td></tr>
+<tr><td>2</td><td>Ivysaur</td><td>Tr&#225;vov&#253;</td><td>60</td><td>62</td><td>63</td><td>60</td></tr>
+<tr><td>3</td><td>Venusaur</td><td>Tr&#225;vov&#253;</td><td>80</td><td>82</td><td>83</td><td>80</td></tr>
+<tr><td>4</td><td>Charmander</td><td>Ohniv&#253;</td><td>39</td><td>52</td><td>43</td><td>65</td></tr>
+<tr><td>5</td><td>Charmeleon</td><td>Ohniv&#253;</td><td>58</td><td>64</td><td>58</td><td>80</td></tr>
+<tr><td>6</td><td>Charizard</td><td>Ohniv&#253;</td><td>78</td><td>84</td><td>78</td><td>100</td></tr>
+<tr><td>7</td><td>Squirtle</td><td>Vodn&#253;</td><td>44</td><td>48</td><td>65</td><td>43</td></tr>
+<tr><td>8</td><td>Wartortle</td><td>Vodn&#253;</td><td>59</td><td>63</td><td>80</td><td>58</td></tr>
+<tr><td>9</td><td>Blastoise</td><td>Vodn&#253;</td><td>79</td><td>83</td><td>100</td><td>78</td></tr>
+<tr><td>10</td><td>Caterpie</td><td>Hmyz&#237;</td><td>45</td><td>30</td><td>35</td><td>45</td></tr>
+<tr><td>11</td><td>Metapod</td><td>Hmyz&#237;</td><td>50</td><td>20</td><td>55</td><td>30</td></tr>
+<tr><td>12</td><td>Butterfree</td><td>Hmyz&#237;</td><td>60</td><td>45</td><td>50</td><td>70</td></tr>
+<tr><td>13</td><td>Weedle</td><td>Hmyz&#237;</td><td>40</td><td>35</td><td>30</td><td>50</td></tr>
+<tr><td>14</td><td>Kakuna</td><td>Hmyz&#237;</td><td>45</td><td>25</td><td>50</td><td>35</td></tr>
+<tr><td>15</td><td>Beedrill</td><td>Hmyz&#237;</td><td>65</td><td>90</td><td>40</td><td>75</td></tr>
+<tr><td>16</td><td>Pidgey</td><td>Norm&#225;lny</td><td>40</td><td>45</td><td>40</td><td>56</td></tr>
+<tr><td>17</td><td>Pidgeotto</td><td>Norm&#225;lny</td><td>63</td><td>60</td><td>55</td><td>71</td></tr>
+<tr><td>18</td><td>Pidgeot</td><td>Norm&#225;lny</td><td>83</td><td>80</td><td>75</td><td>101</td></tr>
+<tr><td>19</td><td>Rattata</td><td>Norm&#225;lny</td><td>30</td><td>56</td><td>35</td><td>72</td></tr>
+<tr><td>20</td><td>Raticate</td><td>Norm&#225;lny</td><td>55</td><td>81</td><td>60</td><td>97</td></tr>
+<tr><td>21</td><td>Spearow</td><td>Norm&#225;lny</td><td>40</td><td>60</td><td>30</td><td>70</td></tr>
+<tr><td>22</td><td>Fearow</td><td>Norm&#225;lny</td><td>65</td><td>90</td><td>65</td><td>100</td></tr>
+<tr><td>23</td><td>Ekans</td><td>Jedov&#253;</td><td>35</td><td>60</td><td>44</td><td>55</td></tr>
+<tr><td>24</td><td>Arbok</td><td>Jedov&#253;</td><td>60</td><td>95</td><td>69</td><td>80</td></tr>
+<tr><td>25</td><td>Pikachu</td><td>Elektrick&#253;</td><td>35</td><td>55</td><td>40</td><td>90</td></tr>
+<tr><td>26</td><td>Raichu</td><td>Elektrick&#253;</td><td>60</td><td>90</td><td>55</td><td>110</td></tr>
+<tr><td>27</td><td>Sandshrew</td><td>Zemn&#253;</td><td>50</td><td>75</td><td>85</td><td>40</td></tr>
+<tr><td>28</td><td>Sandslash</td><td>Zemn&#253;</td><td>75</td><td>100</td><td>110</td><td>65</td></tr>
+<tr><td>29</td><td>Nidoran♀</td><td>Jedov&#253;</td><td>55</td><td>47</td><td>52</td><td>41</td></tr>
+<tr><td>30</td><td>Nidorina</td><td>Jedov&#253;</td><td>70</td><td>62</td><td>67</td><td>56</td></tr>
+<tr><td>31</td><td>Nidoqueen</td><td>Jedov&#253;</td><td>90</td><td>92</td><td>87</td><td>76</td></tr>
+<tr><td>32</td><td>Nidoran♂</td><td>Jedov&#253;</td><td>46</td><td>57</td><td>40</td><td>50</td></tr>
+<tr><td>33</td><td>Nidorino</td><td>Jedov&#253;</td><td>61</td><td>72</td><td>57</td><td>65</td></tr>
+<tr><td>34</td><td>Nidoking</td><td>Jedov&#253;</td><td>81</td><td>102</td><td>77</td><td>85</td></tr>
+<tr><td>35</td><td>Clefairy</td><td>V&#237;l&#237;</td><td>70</td><td>45</td><td>48</td><td>35</td></tr>
+<tr><td>36</td><td>Clefable</td><td>V&#237;l&#237;</td><td>95</td><td>70</td><td>73</td><td>60</td></tr>
+<tr><td>37</td><td>Vulpix</td><td>Ohniv&#253;</td><td>38</td><td>41</td><td>40</td><td>65</td></tr>
+<tr><td>38</td><td>Ninetales</td><td>Ohniv&#253;</td><td>73</td><td>76</td><td>75</td><td>100</td></tr>
+<tr><td>39</td><td>Jigglypuff</td><td>Norm&#225;lny</td><td>115</td><td>45</td><td>20</td><td>20</td></tr>
+<tr><td>40</td><td>Wigglytuff</td><td>Norm&#225;lny</td><td>140</td><td>70</td><td>45</td><td>45</td></tr>
+<tr><td>41</td><td>Zubat</td><td>Jedov&#253;</td><td>40</td><td>45</td><td>35</td><td>55</td></tr>
+<tr><td>42</td><td>Golbat</td><td>Jedov&#253;</td><td>75</td><td>80</td><td>70</td><td>90</td></tr>
+<tr><td>43</td><td>Oddish</td><td>Tr&#225;vov&#253;</td><td>45</td><td>50</td><td>55</td><td>30</td></tr>
+<tr><td>44</td><td>Gloom</td><td>Tr&#225;vov&#253;</td><td>60</td><td>65</td><td>70</td><td>40</td></tr>
+<tr><td>45</td><td>Vileplume</td><td>Tr&#225;vov&#253;</td><td>75</td><td>80</td><td>85</td><td>50</td></tr>
+<tr><td>46</td><td>Paras</td><td>Hmyz&#237;</td><td>35</td><td>70</td><td>55</td><td>25</td></tr>
+<tr><td>47</td><td>Parasect</td><td>Hmyz&#237;</td><td>60</td><td>95</td><td>80</td><td>30</td></tr>
+<tr><td>48</td><td>Venonat</td><td>Hmyz&#237;</td><td>60</td><td>55</td><td>50</td><td>45</td></tr>
+<tr><td>49</td><td>Venomoth</td><td>Hmyz&#237;</td><td>70</td><td>65</td><td>60</td><td>90</td></tr>
+<tr><td>50</td><td>Diglett</td><td>Zemn&#253;</td><td>10</td><td>55</td><td>25</td><td>95</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <details id="pokemon-manual">
+              <summary>Údaje na ručné skopírovanie</summary>
+              <label class="script-label" for="pokemon-data">Označ celý text a skopíruj ho pomocou Ctrl+C.</label>
+              <textarea class="form-control script-input" id="pokemon-data" rows="10" readonly spellcheck="false" wrap="off">Č&#237;slo v Pok&#233;dexe	Meno	Hlavn&#253; typ	HP	&#218;tok	Obrana	R&#253;chlosť
+1	Bulbasaur	Tr&#225;vov&#253;	45	49	49	45
+2	Ivysaur	Tr&#225;vov&#253;	60	62	63	60
+3	Venusaur	Tr&#225;vov&#253;	80	82	83	80
+4	Charmander	Ohniv&#253;	39	52	43	65
+5	Charmeleon	Ohniv&#253;	58	64	58	80
+6	Charizard	Ohniv&#253;	78	84	78	100
+7	Squirtle	Vodn&#253;	44	48	65	43
+8	Wartortle	Vodn&#253;	59	63	80	58
+9	Blastoise	Vodn&#253;	79	83	100	78
+10	Caterpie	Hmyz&#237;	45	30	35	45
+11	Metapod	Hmyz&#237;	50	20	55	30
+12	Butterfree	Hmyz&#237;	60	45	50	70
+13	Weedle	Hmyz&#237;	40	35	30	50
+14	Kakuna	Hmyz&#237;	45	25	50	35
+15	Beedrill	Hmyz&#237;	65	90	40	75
+16	Pidgey	Norm&#225;lny	40	45	40	56
+17	Pidgeotto	Norm&#225;lny	63	60	55	71
+18	Pidgeot	Norm&#225;lny	83	80	75	101
+19	Rattata	Norm&#225;lny	30	56	35	72
+20	Raticate	Norm&#225;lny	55	81	60	97
+21	Spearow	Norm&#225;lny	40	60	30	70
+22	Fearow	Norm&#225;lny	65	90	65	100
+23	Ekans	Jedov&#253;	35	60	44	55
+24	Arbok	Jedov&#253;	60	95	69	80
+25	Pikachu	Elektrick&#253;	35	55	40	90
+26	Raichu	Elektrick&#253;	60	90	55	110
+27	Sandshrew	Zemn&#253;	50	75	85	40
+28	Sandslash	Zemn&#253;	75	100	110	65
+29	Nidoran♀	Jedov&#253;	55	47	52	41
+30	Nidorina	Jedov&#253;	70	62	67	56
+31	Nidoqueen	Jedov&#253;	90	92	87	76
+32	Nidoran♂	Jedov&#253;	46	57	40	50
+33	Nidorino	Jedov&#253;	61	72	57	65
+34	Nidoking	Jedov&#253;	81	102	77	85
+35	Clefairy	V&#237;l&#237;	70	45	48	35
+36	Clefable	V&#237;l&#237;	95	70	73	60
+37	Vulpix	Ohniv&#253;	38	41	40	65
+38	Ninetales	Ohniv&#253;	73	76	75	100
+39	Jigglypuff	Norm&#225;lny	115	45	20	20
+40	Wigglytuff	Norm&#225;lny	140	70	45	45
+41	Zubat	Jedov&#253;	40	45	35	55
+42	Golbat	Jedov&#253;	75	80	70	90
+43	Oddish	Tr&#225;vov&#253;	45	50	55	30
+44	Gloom	Tr&#225;vov&#253;	60	65	70	40
+45	Vileplume	Tr&#225;vov&#253;	75	80	85	50
+46	Paras	Hmyz&#237;	35	70	55	25
+47	Parasect	Hmyz&#237;	60	95	80	30
+48	Venonat	Hmyz&#237;	60	55	50	45
+49	Venomoth	Hmyz&#237;	70	65	60	90
+50	Diglett	Zemn&#253;	10	55	25	95</textarea>
+            </details>
+            <h3 class="h5 mt-4" id="population-title">Krajiny a počet obyvateľov</h3>
+            <p>Skopíruj údaje a vlož ich do bunky A1 v Exceli. Krajiny a počty obyvateľov sa vložia do dvoch stĺpcov.</p>
+            <button class="btn btn-outline-dark mb-2" type="button" id="copy-population">Skopírovať do Excelu</button>
+            <p id="copy-status" role="status" aria-live="polite"></p>
+            <div class="table-responsive">
+              <table class="table table-striped" aria-labelledby="population-title">
+                <thead><tr><th scope="col">Krajina</th><th scope="col">Počet obyvateľov</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Belgicko</th><td>11955308</td></tr>
+                  <tr><th scope="row">Bulharsko</th><td>6423207</td></tr>
+                  <tr><th scope="row">Cyprus</th><td>997361</td></tr>
+                  <tr><th scope="row">Česko</th><td>10931023</td></tr>
+                  <tr><th scope="row">Dánsko</th><td>6016030</td></tr>
+                  <tr><th scope="row">Estónsko</th><td>1360745</td></tr>
+                  <tr><th scope="row">Fínsko</th><td>5632881</td></tr>
+                  <tr><th scope="row">Francúzsko</th><td>69112309</td></tr>
+                  <tr><th scope="row">Grécko</th><td>10366586</td></tr>
+                  <tr><th scope="row">Holandsko</th><td>18277969</td></tr>
+                  <tr><th scope="row">Chorvátsko</th><td>3876002</td></tr>
+                  <tr><th scope="row">Írsko</th><td>5511056</td></tr>
+                  <tr><th scope="row">Litva</th><td>2887592</td></tr>
+                  <tr><th scope="row">Lotyšsko</th><td>1845096</td></tr>
+                  <tr><th scope="row">Luxembursko</th><td>689189</td></tr>
+                  <tr><th scope="row">Maďarsko</th><td>9488428</td></tr>
+                  <tr><th scope="row">Malta</th><td>588254</td></tr>
+                  <tr><th scope="row">Nemecko</th><td>83415684</td></tr>
+                  <tr><th scope="row">Poľsko</th><td>37289701</td></tr>
+                  <tr><th scope="row">Portugalsko</th><td>11424031</td></tr>
+                  <tr><th scope="row">Rakúsko</th><td>9197500</td></tr>
+                  <tr><th scope="row">Rumunsko</th><td>19041322</td></tr>
+                  <tr><th scope="row">Slovensko</th><td>5441257</td></tr>
+                  <tr><th scope="row">Slovinsko</th><td>2135107</td></tr>
+                  <tr><th scope="row">Španielsko</th><td>49596376</td></tr>
+                  <tr><th scope="row">Švédsko</th><td>10586000</td></tr>
+                  <tr><th scope="row">Taliansko</th><td>59762989</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <details id="population-manual">
+              <summary>Údaje na ručné skopírovanie</summary>
+              <label class="script-label" for="population-data">Označ celý text a skopíruj ho pomocou Ctrl+C.</label>
+              <textarea class="form-control script-input" id="population-data" rows="10" readonly spellcheck="false" wrap="off">Krajina	Počet obyvateľov
+Belgicko	11955308
+Bulharsko	6423207
+Cyprus	997361
+Česko	10931023
+Dánsko	6016030
+Estónsko	1360745
+Fínsko	5632881
+Francúzsko	69112309
+Grécko	10366586
+Holandsko	18277969
+Chorvátsko	3876002
+Írsko	5511056
+Litva	2887592
+Lotyšsko	1845096
+Luxembursko	689189
+Maďarsko	9488428
+Malta	588254
+Nemecko	83415684
+Poľsko	37289701
+Portugalsko	11424031
+Rakúsko	9197500
+Rumunsko	19041322
+Slovensko	5441257
+Slovinsko	2135107
+Španielsko	49596376
+Švédsko	10586000
+Taliansko	59762989</textarea>
+            </details>
+          </div>
+        </section>
+        <section class="content-section" aria-labelledby="malkaci-title">
+          <div class="content-label">
+            <span class="content-number">02</span>
+            <h2 id="malkaci-title">Malkáči</h2>
+          </div>
+          <div class="content-body">
+            <ul>
+              <li class="mb-3">Scratch<br><a href="https://scratch.mit.edu/" target="_blank" rel="noopener noreferrer">https://scratch.mit.edu/</a></li>
+              <li class="mb-3">TurboWarp – editor<br><a href="https://turbowarp.org/editor" target="_blank" rel="noopener noreferrer">https://turbowarp.org/editor</a></li>
+              <li class="mb-3">Padajúce Jablká – stiahnuť súbor<br><a class="text-break" href="Resources/2026-12-04/Jablka_malkaci.sb3" download>Resources/2026-12-04/Jablka_malkaci.sb3</a></li>
+              <li class="mb-3">Langtonov mravec – stiahnuť súbor<br><a class="text-break" href="Resources/2026-12-04/LangtonAnt.sb3" download>Resources/2026-12-04/LangtonAnt.sb3</a></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <nav class="week-navigation" aria-label="Navigácia medzi týždňami">
+        <a class="back-link" href="../index.html"><span aria-hidden="true">&larr;</span> Späť na týždenný prehľad</a>
+        <a class="back-link" href="2026-11-27.html">Predchádzajúci týždeň</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-container d-flex justify-content-between align-items-center">
+      <span>INFORMATIKA PRE LUMINIS</span>
+      <a href="../index.html">VŠETKY TÝŽDNE</a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('copy-population').addEventListener('click', async () => {
+      const data = document.getElementById('population-data');
+      const status = document.getElementById('copy-status');
+      try {
+        await navigator.clipboard.writeText(data.value);
+        status.textContent = 'Skopírované. V Exceli klikni na bunku A1 a stlač Ctrl+V.';
+      } catch {
+        document.getElementById('population-manual').open = true;
+        data.focus();
+        data.select();
+        status.textContent = 'Text je označený. Stlač Ctrl+C a potom ho vlož do Excelu pomocou Ctrl+V.';
+      }
+    });
+    document.getElementById('copy-pokemon').addEventListener('click', async () => {
+      const data = document.getElementById('pokemon-data');
+      const status = document.getElementById('pokemon-status');
+      try {
+        await navigator.clipboard.writeText(data.value);
+        status.textContent = 'Skopírované. V Exceli alebo Google Sheets klikni na bunku A1 a stlač Ctrl+V.';
+      } catch {
+        document.getElementById('pokemon-manual').open = true;
+        data.focus();
+        data.select();
+        status.textContent = 'Text je označený. Stlač Ctrl+C a potom ho vlož do tabuľky pomocou Ctrl+V.';
+      }
+    });
+  </script>
+</body>
+</html>
